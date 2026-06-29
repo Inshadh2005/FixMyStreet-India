@@ -1,0 +1,6 @@
+{
+  "name": "FixMyStreet India",
+  "description": "Report. Track. Transform. A citizen-powered civic reporting platform for Indian infrastructure issues.",
+  "requestFramePermissions": ["camera", "geolocation", "microphone"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

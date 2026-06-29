@@ -1,0 +1,850 @@
+{
+  "users": [
+    {
+      "uid": "user_rahul",
+      "displayName": "Rahul Sharma",
+      "email": "rahul.sharma@civic.in",
+      "phone": "+91 9876543210",
+      "photoURL": "https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?w=150",
+      "role": "citizen",
+      "civicScore": 409,
+      "badges": [
+        "first_report",
+        "verified_citizen",
+        "community_hero",
+        "ai_helper",
+        "pothole_patrol_1",
+        "street_guardian_1",
+        "sla_enforcer_1",
+        "garbage_buster",
+        "resolver"
+      ],
+      "reportsCount": 3,
+      "resolvedCount": 2,
+      "city": "Bengaluru",
+      "defaultWard": "Ward 42 - Shantala Nagar",
+      "language": "en",
+      "notificationsEnabled": true,
+      "createdAt": "2026-06-29T07:19:46.713Z",
+      "lastActive": "2026-06-29T07:19:46.713Z",
+      "upvotesCount": 1
+    },
+    {
+      "uid": "user_meena",
+      "displayName": "Officer Meena Iyer",
+      "email": "meena.iyer@bbmp.gov.in",
+      "phone": "+91 9900088877",
+      "photoURL": "https://images.unsplash.com/photo-1573496359142-b8d87734a5a2?w=150",
+      "role": "authority",
+      "civicScore": 450,
+      "badges": [
+        "resolver",
+        "verified_citizen"
+      ],
+      "reportsCount": 0,
+      "resolvedCount": 12,
+      "city": "Bengaluru",
+      "defaultWard": "Ward 42 - Shantala Nagar",
+      "language": "en",
+      "notificationsEnabled": true,
+      "createdAt": "2026-06-29T07:19:46.713Z",
+      "lastActive": "2026-06-29T07:19:46.713Z"
+    }
+  ],
+  "reports": [
+    {
+      "id": "report_1",
+      "reporterId": "user_rahul",
+      "reporterName": "Rahul Sharma",
+      "reporterPhoto": "https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?w=150",
+      "anonymous": false,
+      "title": "Massive crater-like pothole on Residency Road",
+      "description": "Huge pothole right in front of the popular gateway. Extremely dangerous for two-wheelers, especially during night hours and rain water accumulation.",
+      "category": "pothole",
+      "severity": "CRITICAL_OVERDUE",
+      "location": {
+        "lat": 12.9716,
+        "lng": 77.5946,
+        "address": "Residency Road, Shantala Nagar, Ashok Nagar, Bengaluru, Karnataka 560025",
+        "ward": "Ward 42 - Shantala Nagar",
+        "pincode": "560025",
+        "city": "Bengaluru"
+      },
+      "images": [
+        {
+          "url": "https://images.unsplash.com/photo-1515162305285-0293e4767cc2?w=600",
+          "uploadedAt": "2026-06-29T07:19:46.713Z"
+        }
+      ],
+      "status": "open",
+      "statusHistory": [
+        {
+          "status": "open",
+          "timestamp": "2026-06-25T07:19:46.713Z",
+          "updatedBy": "system",
+          "updatedByName": "System",
+          "note": "Report registered by Rahul Sharma."
+        },
+        {
+          "status": "acknowledged",
+          "timestamp": "2026-06-26T07:19:46.713Z",
+          "updatedBy": "user_meena",
+          "updatedByName": "Officer Meena Iyer",
+          "note": "Acknowledged by BBMP Maintenance Department. Assigned to local engineering task force."
+        },
+        {
+          "status": "in_progress",
+          "timestamp": "2026-06-28T07:19:46.713Z",
+          "updatedBy": "user_meena",
+          "updatedByName": "Officer Meena Iyer",
+          "note": "Repair team has been dispatched with tarmac mix."
+        },
+        {
+          "status": "🚨 SLA OVERDUE: Escalated to Ward Commissioner",
+          "timestamp": "2026-06-29T07:19:46.719Z",
+          "updatedBy": "system_sla",
+          "updatedByName": "Municipal SLA Monitor",
+          "note": "Critical ticket unresolved for 96.0 hours (>48h SLA). Automatically escalated to Ward Commissioner."
+        },
+        {
+          "status": "open",
+          "timestamp": "2026-06-29T07:23:28.613Z",
+          "updatedBy": "authority_system",
+          "updatedByName": "BBMP Ward Officer",
+          "note": "Automated status update from BBMP control center. Status shifted from 🚨 SLA OVERDUE: Escalated to Ward Commissioner to open."
+        },
+        {
+          "status": "🚨 SLA OVERDUE: Escalated to Ward Commissioner",
+          "timestamp": "2026-06-29T07:23:48.612Z",
+          "updatedBy": "system_sla",
+          "updatedByName": "Municipal SLA Monitor",
+          "note": "Critical ticket unresolved for 96.1 hours (>48h SLA). Automatically escalated to Ward Commissioner."
+        },
+        {
+          "status": "open",
+          "timestamp": "2026-06-29T07:24:03.614Z",
+          "updatedBy": "authority_system",
+          "updatedByName": "BBMP Ward Officer",
+          "note": "Automated status update from BBMP control center. Status shifted from 🚨 SLA OVERDUE: Escalated to Ward Commissioner to open."
+        },
+        {
+          "status": "🚨 SLA OVERDUE: Escalated to Ward Commissioner",
+          "timestamp": "2026-06-29T07:24:18.612Z",
+          "updatedBy": "system_sla",
+          "updatedByName": "Municipal SLA Monitor",
+          "note": "Critical ticket unresolved for 96.1 hours (>48h SLA). Automatically escalated to Ward Commissioner."
+        },
+        {
+          "status": "open",
+          "timestamp": "2026-06-29T07:25:13.616Z",
+          "updatedBy": "authority_system",
+          "updatedByName": "BBMP Ward Officer",
+          "note": "Automated status update from BBMP control center. Status shifted from 🚨 SLA OVERDUE: Escalated to Ward Commissioner to open."
+        },
+        {
+          "status": "🚨 SLA OVERDUE: Escalated to Ward Commissioner",
+          "timestamp": "2026-06-29T07:25:18.615Z",
+          "updatedBy": "system_sla",
+          "updatedByName": "Municipal SLA Monitor",
+          "note": "Critical ticket unresolved for 96.1 hours (>48h SLA). Automatically escalated to Ward Commissioner."
+        },
+        {
+          "status": "open",
+          "timestamp": "2026-06-29T07:25:48.617Z",
+          "updatedBy": "authority_system",
+          "updatedByName": "BBMP Ward Officer",
+          "note": "Automated status update from BBMP control center. Status shifted from 🚨 SLA OVERDUE: Escalated to Ward Commissioner to open."
+        },
+        {
+          "status": "🚨 SLA OVERDUE: Escalated to Ward Commissioner",
+          "timestamp": "2026-06-29T07:26:18.617Z",
+          "updatedBy": "system_sla",
+          "updatedByName": "Municipal SLA Monitor",
+          "note": "Critical ticket unresolved for 96.1 hours (>48h SLA). Automatically escalated to Ward Commissioner."
+        },
+        {
+          "status": "open",
+          "timestamp": "2026-06-29T07:26:23.618Z",
+          "updatedBy": "authority_system",
+          "updatedByName": "BBMP Ward Officer",
+          "note": "Automated status update from BBMP control center. Status shifted from 🚨 SLA OVERDUE: Escalated to Ward Commissioner to open."
+        },
+        {
+          "status": "🚨 SLA OVERDUE: Escalated to Ward Commissioner",
+          "timestamp": "2026-06-29T07:26:48.618Z",
+          "updatedBy": "system_sla",
+          "updatedByName": "Municipal SLA Monitor",
+          "note": "Critical ticket unresolved for 96.1 hours (>48h SLA). Automatically escalated to Ward Commissioner."
+        },
+        {
+          "status": "open",
+          "timestamp": "2026-06-29T07:26:58.619Z",
+          "updatedBy": "authority_system",
+          "updatedByName": "BBMP Ward Officer",
+          "note": "Automated status update from BBMP control center. Status shifted from 🚨 SLA OVERDUE: Escalated to Ward Commissioner to open."
+        },
+        {
+          "status": "🚨 SLA OVERDUE: Escalated to Ward Commissioner",
+          "timestamp": "2026-06-29T07:27:18.618Z",
+          "updatedBy": "system_sla",
+          "updatedByName": "Municipal SLA Monitor",
+          "note": "Critical ticket unresolved for 96.1 hours (>48h SLA). Automatically escalated to Ward Commissioner."
+        },
+        {
+          "status": "open",
+          "timestamp": "2026-06-29T07:28:04.341Z",
+          "updatedBy": "authority_system",
+          "updatedByName": "BBMP Ward Officer",
+          "note": "Automated status update from BBMP control center. Status shifted from 🚨 SLA OVERDUE: Escalated to Ward Commissioner to open."
+        },
+        {
+          "status": "🚨 SLA OVERDUE: Escalated to Ward Commissioner",
+          "timestamp": "2026-06-29T07:28:29.340Z",
+          "updatedBy": "system_sla",
+          "updatedByName": "Municipal SLA Monitor",
+          "note": "Critical ticket unresolved for 96.1 hours (>48h SLA). Automatically escalated to Ward Commissioner."
+        },
+        {
+          "status": "open",
+          "timestamp": "2026-06-29T07:28:39.342Z",
+          "updatedBy": "authority_system",
+          "updatedByName": "BBMP Ward Officer",
+          "note": "Automated status update from BBMP control center. Status shifted from 🚨 SLA OVERDUE: Escalated to Ward Commissioner to open."
+        },
+        {
+          "status": "🚨 SLA OVERDUE: Escalated to Ward Commissioner",
+          "timestamp": "2026-06-29T07:28:59.341Z",
+          "updatedBy": "system_sla",
+          "updatedByName": "Municipal SLA Monitor",
+          "note": "Critical ticket unresolved for 96.2 hours (>48h SLA). Automatically escalated to Ward Commissioner."
+        },
+        {
+          "status": "open",
+          "timestamp": "2026-06-29T07:29:14.342Z",
+          "updatedBy": "authority_system",
+          "updatedByName": "BBMP Ward Officer",
+          "note": "Automated status update from BBMP control center. Status shifted from 🚨 SLA OVERDUE: Escalated to Ward Commissioner to open."
+        },
+        {
+          "status": "🚨 SLA OVERDUE: Escalated to Ward Commissioner",
+          "timestamp": "2026-06-29T07:29:29.343Z",
+          "updatedBy": "system_sla",
+          "updatedByName": "Municipal SLA Monitor",
+          "note": "Critical ticket unresolved for 96.2 hours (>48h SLA). Automatically escalated to Ward Commissioner."
+        },
+        {
+          "status": "open",
+          "timestamp": "2026-06-29T07:29:49.343Z",
+          "updatedBy": "authority_system",
+          "updatedByName": "BBMP Ward Officer",
+          "note": "Automated status update from BBMP control center. Status shifted from 🚨 SLA OVERDUE: Escalated to Ward Commissioner to open."
+        },
+        {
+          "status": "🚨 SLA OVERDUE: Escalated to Ward Commissioner",
+          "timestamp": "2026-06-29T07:29:59.343Z",
+          "updatedBy": "system_sla",
+          "updatedByName": "Municipal SLA Monitor",
+          "note": "Critical ticket unresolved for 96.2 hours (>48h SLA). Automatically escalated to Ward Commissioner."
+        },
+        {
+          "status": "open",
+          "timestamp": "2026-06-29T07:30:24.343Z",
+          "updatedBy": "authority_system",
+          "updatedByName": "BBMP Ward Officer",
+          "note": "Automated status update from BBMP control center. Status shifted from 🚨 SLA OVERDUE: Escalated to Ward Commissioner to open."
+        },
+        {
+          "status": "🚨 SLA OVERDUE: Escalated to Ward Commissioner",
+          "timestamp": "2026-06-29T07:30:29.344Z",
+          "updatedBy": "system_sla",
+          "updatedByName": "Municipal SLA Monitor",
+          "note": "Critical ticket unresolved for 96.2 hours (>48h SLA). Automatically escalated to Ward Commissioner."
+        },
+        {
+          "status": "open",
+          "timestamp": "2026-06-29T07:30:59.344Z",
+          "updatedBy": "authority_system",
+          "updatedByName": "BBMP Ward Officer",
+          "note": "Automated status update from BBMP control center. Status shifted from 🚨 SLA OVERDUE: Escalated to Ward Commissioner to open."
+        },
+        {
+          "status": "🚨 SLA OVERDUE: Escalated to Ward Commissioner",
+          "timestamp": "2026-06-29T07:30:59.344Z",
+          "updatedBy": "system_sla",
+          "updatedByName": "Municipal SLA Monitor",
+          "note": "Critical ticket unresolved for 96.2 hours (>48h SLA). Automatically escalated to Ward Commissioner."
+        },
+        {
+          "status": "open",
+          "timestamp": "2026-06-29T07:31:34.344Z",
+          "updatedBy": "authority_system",
+          "updatedByName": "BBMP Ward Officer",
+          "note": "Automated status update from BBMP control center. Status shifted from 🚨 SLA OVERDUE: Escalated to Ward Commissioner to open."
+        },
+        {
+          "status": "🚨 SLA OVERDUE: Escalated to Ward Commissioner",
+          "timestamp": "2026-06-29T07:31:59.345Z",
+          "updatedBy": "system_sla",
+          "updatedByName": "Municipal SLA Monitor",
+          "note": "Critical ticket unresolved for 96.2 hours (>48h SLA). Automatically escalated to Ward Commissioner."
+        },
+        {
+          "status": "open",
+          "timestamp": "2026-06-29T07:32:09.345Z",
+          "updatedBy": "authority_system",
+          "updatedByName": "BBMP Ward Officer",
+          "note": "Automated status update from BBMP control center. Status shifted from 🚨 SLA OVERDUE: Escalated to Ward Commissioner to open."
+        },
+        {
+          "status": "🚨 SLA OVERDUE: Escalated to Ward Commissioner",
+          "timestamp": "2026-06-29T07:32:29.347Z",
+          "updatedBy": "system_sla",
+          "updatedByName": "Municipal SLA Monitor",
+          "note": "Critical ticket unresolved for 96.2 hours (>48h SLA). Automatically escalated to Ward Commissioner."
+        },
+        {
+          "status": "open",
+          "timestamp": "2026-06-29T07:32:44.345Z",
+          "updatedBy": "authority_system",
+          "updatedByName": "BBMP Ward Officer",
+          "note": "Automated status update from BBMP control center. Status shifted from 🚨 SLA OVERDUE: Escalated to Ward Commissioner to open."
+        },
+        {
+          "status": "🚨 SLA OVERDUE: Escalated to Ward Commissioner",
+          "timestamp": "2026-06-29T07:32:59.348Z",
+          "updatedBy": "system_sla",
+          "updatedByName": "Municipal SLA Monitor",
+          "note": "Critical ticket unresolved for 96.2 hours (>48h SLA). Automatically escalated to Ward Commissioner."
+        },
+        {
+          "status": "open",
+          "timestamp": "2026-06-29T07:33:19.347Z",
+          "updatedBy": "authority_system",
+          "updatedByName": "BBMP Ward Officer",
+          "note": "Automated status update from BBMP control center. Status shifted from 🚨 SLA OVERDUE: Escalated to Ward Commissioner to open."
+        },
+        {
+          "status": "🚨 SLA OVERDUE: Escalated to Ward Commissioner",
+          "timestamp": "2026-06-29T07:33:29.349Z",
+          "updatedBy": "system_sla",
+          "updatedByName": "Municipal SLA Monitor",
+          "note": "Critical ticket unresolved for 96.2 hours (>48h SLA). Automatically escalated to Ward Commissioner."
+        },
+        {
+          "status": "open",
+          "timestamp": "2026-06-29T07:33:54.349Z",
+          "updatedBy": "authority_system",
+          "updatedByName": "BBMP Ward Officer",
+          "note": "Automated status update from BBMP control center. Status shifted from 🚨 SLA OVERDUE: Escalated to Ward Commissioner to open."
+        }
+      ],
+      "upvotes": 42,
+      "commentsCount": 2,
+      "viewsCount": 154,
+      "isVerified": true,
+      "isHighPriority": true,
+      "createdAt": "2026-06-25T07:19:46.713Z",
+      "updatedAt": "2026-06-29T07:33:54.349Z",
+      "governmentResponse": {
+        "officerName": "Officer Meena Iyer",
+        "designation": "Assistant Executive Engineer",
+        "department": "BBMP Road Infrastructure Division",
+        "message": "We have inspected the Residency Road crater. The repair team has been allocated a batch of cold-mix asphalt, and pothole filling is scheduled to begin overnight during low traffic hours to minimize disruption. We aim to complete the rectification within 12 hours.",
+        "updatedAt": "2026-06-28T07:19:46.713Z"
+      },
+      "isEscalated": true
+    },
+    {
+      "id": "report_2",
+      "reporterId": "user_rahul",
+      "reporterName": "Rahul Sharma",
+      "reporterPhoto": "https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?w=150",
+      "anonymous": true,
+      "title": "Overflowing commercial garbage dump near Metro Station",
+      "description": "The garbage collection bin has not been cleared for three days. Rotting waste is spilling onto the footpath, causing immense foul smell and attracting stray animals.",
+      "category": "garbage",
+      "severity": "high",
+      "location": {
+        "lat": 12.9756,
+        "lng": 77.6012,
+        "address": "MG Road Metro Station Exit A, Bengaluru, Karnataka 560001",
+        "ward": "Ward 42 - Shantala Nagar",
+        "pincode": "560001",
+        "city": "Bengaluru"
+      },
+      "images": [
+        {
+          "url": "https://images.unsplash.com/photo-1611284446314-60a58ac0deb9?w=600",
+          "uploadedAt": "2026-06-29T07:19:46.713Z"
+        }
+      ],
+      "status": "resolved",
+      "statusHistory": [
+        {
+          "status": "open",
+          "timestamp": "2026-06-28T19:19:46.713Z",
+          "updatedBy": "system",
+          "updatedByName": "System",
+          "note": "Report submitted anonymously."
+        },
+        {
+          "status": "acknowledged",
+          "timestamp": "2026-06-29T07:20:21.696Z",
+          "updatedBy": "authority_system",
+          "updatedByName": "BBMP Ward Officer",
+          "note": "Automated status update from BBMP control center. Status shifted from open to acknowledged."
+        },
+        {
+          "status": "in_progress",
+          "timestamp": "2026-06-29T07:20:56.696Z",
+          "updatedBy": "authority_system",
+          "updatedByName": "BBMP Ward Officer",
+          "note": "Automated status update from BBMP control center. Status shifted from acknowledged to in_progress."
+        },
+        {
+          "status": "resolved",
+          "timestamp": "2026-06-29T07:21:31.696Z",
+          "updatedBy": "authority_system",
+          "updatedByName": "BBMP Ward Officer",
+          "note": "Automated status update from BBMP control center. Status shifted from in_progress to resolved."
+        }
+      ],
+      "upvotes": 18,
+      "commentsCount": 1,
+      "viewsCount": 45,
+      "isVerified": false,
+      "isHighPriority": false,
+      "createdAt": "2026-06-28T19:19:46.713Z",
+      "updatedAt": "2026-06-29T07:21:31.696Z"
+    },
+    {
+      "id": "report_3",
+      "reporterId": "user_anonymous",
+      "reporterName": "Anonymous Citizen",
+      "reporterPhoto": "https://images.unsplash.com/photo-1535713875002-d1d0cf377fde?w=150",
+      "anonymous": true,
+      "title": "Stray sewage water leak flooding roadside shops",
+      "description": "Sewage pipe has burst near the crossroad. Dirty black water is logging the road causing severe health risks.",
+      "category": "sewage",
+      "severity": "critical",
+      "location": {
+        "lat": 12.9682,
+        "lng": 77.6011,
+        "address": "Richmond Town, Bengaluru, Karnataka",
+        "ward": "Ward 43",
+        "pincode": "560025",
+        "city": "Bangalore"
+      },
+      "images": [
+        {
+          "url": "https://images.unsplash.com/photo-1504307651254-35680f356dfd?w=600"
+        }
+      ],
+      "status": "resolved",
+      "statusHistory": [
+        {
+          "status": "open",
+          "timestamp": "2026-06-21T07:19:46.713Z",
+          "updatedBy": "system",
+          "updatedByName": "System",
+          "note": "Report registered."
+        },
+        {
+          "status": "acknowledged",
+          "timestamp": "2026-06-22T07:19:46.713Z",
+          "updatedBy": "user_meena",
+          "updatedByName": "Officer Meena Iyer",
+          "note": "Sewerage department alerted."
+        },
+        {
+          "status": "resolved",
+          "timestamp": "2026-06-23T07:19:46.713Z",
+          "updatedBy": "user_meena",
+          "updatedByName": "Officer Meena Iyer",
+          "note": "Pipe leak repaired successfully. Road has been disinfected."
+        }
+      ],
+      "upvotes": 29,
+      "commentsCount": 3,
+      "viewsCount": 88,
+      "isVerified": true,
+      "isHighPriority": true,
+      "createdAt": "2026-06-21T07:19:46.713Z",
+      "updatedAt": "2026-06-23T07:19:46.713Z",
+      "resolvedAt": "2026-06-23T07:19:46.713Z",
+      "resolvedImage": "https://images.unsplash.com/photo-1541888946425-d81bb19240f5?w=600",
+      "governmentResponse": {
+        "officerName": "Officer Rajesh Kumar",
+        "designation": "Chief Sanitation Inspector",
+        "department": "BWSSB Sewerage Operations Division",
+        "message": "The broken sewer line causing flooding near Richmond Town has been completely sealed and reinforced. Our sanitation crew has disinfected the logged roadside and checked adjacent properties for contamination. The issue is officially closed. Thank you to the citizens who flagged this.",
+        "updatedAt": "2026-06-23T07:19:46.713Z"
+      }
+    },
+    {
+      "id": "report_emergency_flooding",
+      "reporterId": "user_rahul",
+      "reporterName": "Rahul Sharma",
+      "reporterPhoto": "https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?w=150",
+      "anonymous": false,
+      "title": "Severe Highway Flooding & Road Blockage at Underpass",
+      "description": "Deep flash flooding under the Residency Road highway flyover underpass. Water levels are exceeding 3 feet, causing stalled vehicles, extreme safety risks, and complete traffic halting. Avoid this route immediately!",
+      "category": "flooding",
+      "severity": "critical",
+      "location": {
+        "lat": 12.973,
+        "lng": 77.596,
+        "address": "Residency Road Flyover Underpass, Shantala Nagar, Bengaluru, Karnataka 560025",
+        "ward": "Ward 42 - Shantala Nagar",
+        "pincode": "560025",
+        "city": "Bengaluru"
+      },
+      "images": [
+        {
+          "url": "https://images.unsplash.com/photo-1547683905-f686c993aae5?w=600"
+        }
+      ],
+      "status": "resolved",
+      "statusHistory": [
+        {
+          "status": "open",
+          "timestamp": "2026-06-29T05:19:46.713Z",
+          "updatedBy": "system",
+          "updatedByName": "System",
+          "note": "Emergency alert registered."
+        },
+        {
+          "status": "acknowledged",
+          "timestamp": "2026-06-29T07:22:06.697Z",
+          "updatedBy": "authority_system",
+          "updatedByName": "BBMP Ward Officer",
+          "note": "Automated status update from BBMP control center. Status shifted from open to acknowledged."
+        },
+        {
+          "status": "in_progress",
+          "timestamp": "2026-06-29T07:22:53.614Z",
+          "updatedBy": "authority_system",
+          "updatedByName": "BBMP Ward Officer",
+          "note": "Automated status update from BBMP control center. Status shifted from acknowledged to in_progress."
+        },
+        {
+          "status": "resolved",
+          "timestamp": "2026-06-29T07:24:38.615Z",
+          "updatedBy": "authority_system",
+          "updatedByName": "BBMP Ward Officer",
+          "note": "Automated status update from BBMP control center. Status shifted from in_progress to resolved."
+        }
+      ],
+      "upvotes": 42,
+      "commentsCount": 2,
+      "viewsCount": 120,
+      "isVerified": true,
+      "isHighPriority": true,
+      "createdAt": "2026-06-29T05:19:46.713Z",
+      "updatedAt": "2026-06-29T07:24:38.615Z"
+    },
+    {
+      "id": "report_emergency_manhole",
+      "reporterId": "user_anonymous",
+      "reporterName": "Anonymous Neighbor",
+      "reporterPhoto": "",
+      "anonymous": true,
+      "title": "⚠️ DANGER: Completely Open Manhole on Walkway",
+      "description": "A large open drainage manhole has no cover right on the busy pedestrian pavement. It is completely concealed during evening dark hours, presenting a high risk of fatal falls. Local shopkeepers have placed a temporary wooden stick, but it needs immediate municipal cover replacement.",
+      "category": "sewage",
+      "severity": "critical",
+      "location": {
+        "lat": 12.978,
+        "lng": 77.591,
+        "address": "MG Road Promenade Walkway, Shantala Nagar, Bengaluru, Karnataka 560001",
+        "ward": "Ward 42 - Shantala Nagar",
+        "pincode": "560001",
+        "city": "Bengaluru"
+      },
+      "images": [
+        {
+          "url": "https://images.unsplash.com/photo-1515162305285-0293e4767cc2?w=600"
+        }
+      ],
+      "status": "open",
+      "statusHistory": [
+        {
+          "status": "open",
+          "timestamp": "2026-06-29T03:19:46.713Z",
+          "updatedBy": "system",
+          "updatedByName": "System",
+          "note": "Emergency alert registered."
+        }
+      ],
+      "upvotes": 56,
+      "commentsCount": 1,
+      "viewsCount": 194,
+      "isVerified": true,
+      "isHighPriority": true,
+      "createdAt": "2026-06-29T03:19:46.713Z",
+      "updatedAt": "2026-06-29T03:19:46.713Z"
+    }
+  ],
+  "comments": [
+    {
+      "id": "comment_1",
+      "reportId": "report_1",
+      "userId": "user_meena",
+      "userName": "Officer Meena Iyer",
+      "userPhoto": "https://images.unsplash.com/photo-1573496359142-b8d87734a5a2?w=150",
+      "text": "Thanks for reporting, Rahul. I have flagged this to the BBMP assistant executive engineer for immediate actions.",
+      "createdAt": "2026-06-26T07:19:46.713Z"
+    },
+    {
+      "id": "comment_2",
+      "border": "pothole",
+      "reportId": "report_1",
+      "userId": "user_custom",
+      "userName": "Vikram Naidu",
+      "userPhoto": "",
+      "text": "This is a serious pothole, almost wrecked my bike last night. Please fix this soon!",
+      "createdAt": "2026-06-29T07:19:46.713Z"
+    }
+  ],
+  "votes": [
+    {
+      "id": "vote_1",
+      "userId": "user_rahul",
+      "reportId": "report_1",
+      "createdAt": "2026-06-29T07:19:46.713Z"
+    }
+  ],
+  "notifications": [
+    {
+      "id": "notif_1782717621696",
+      "userId": "user_rahul",
+      "type": "status_update",
+      "reportId": "report_2",
+      "title": "⚠️ Status Update: Overflowing commercial garbage dump near Metro Station",
+      "body": "Your flagged garbage on MG Road Metro Station Exit A has been updated to ACKNOWLEDGED by BBMP.",
+      "read": false,
+      "createdAt": "2026-06-29T07:20:21.696Z"
+    },
+    {
+      "id": "notif_1782717656696",
+      "userId": "user_rahul",
+      "type": "status_update",
+      "reportId": "report_2",
+      "title": "⚠️ Status Update: Overflowing commercial garbage dump near Metro Station",
+      "body": "Your flagged garbage on MG Road Metro Station Exit A has been updated to IN PROGRESS by BBMP.",
+      "read": false,
+      "createdAt": "2026-06-29T07:20:56.696Z"
+    },
+    {
+      "id": "notif_1782717691696",
+      "userId": "user_rahul",
+      "type": "status_update",
+      "reportId": "report_2",
+      "title": "⚠️ Status Update: Overflowing commercial garbage dump near Metro Station",
+      "body": "Your flagged garbage on MG Road Metro Station Exit A has been updated to RESOLVED by BBMP.",
+      "read": false,
+      "createdAt": "2026-06-29T07:21:31.696Z"
+    },
+    {
+      "id": "notif_1782717726697",
+      "userId": "user_rahul",
+      "type": "status_update",
+      "reportId": "report_emergency_flooding",
+      "title": "⚠️ Status Update: Severe Highway Flooding & Road Blockage at Underpass",
+      "body": "Your flagged flooding on Residency Road Flyover Underpass has been updated to ACKNOWLEDGED by BBMP.",
+      "read": false,
+      "createdAt": "2026-06-29T07:22:06.697Z"
+    },
+    {
+      "id": "notif_1782717773614",
+      "userId": "user_rahul",
+      "type": "status_update",
+      "reportId": "report_emergency_flooding",
+      "title": "⚠️ Status Update: Severe Highway Flooding & Road Blockage at Underpass",
+      "body": "Your flagged flooding on Residency Road Flyover Underpass has been updated to IN PROGRESS by BBMP.",
+      "read": false,
+      "createdAt": "2026-06-29T07:22:53.614Z"
+    },
+    {
+      "id": "notif_1782717808613",
+      "userId": "user_rahul",
+      "type": "status_update",
+      "reportId": "report_1",
+      "title": "⚠️ Status Update: Massive crater-like pothole on Residency Road",
+      "body": "Your flagged pothole on Residency Road has been updated to OPEN by BBMP.",
+      "read": false,
+      "createdAt": "2026-06-29T07:23:28.613Z"
+    },
+    {
+      "id": "notif_1782717843614",
+      "userId": "user_rahul",
+      "type": "status_update",
+      "reportId": "report_1",
+      "title": "⚠️ Status Update: Massive crater-like pothole on Residency Road",
+      "body": "Your flagged pothole on Residency Road has been updated to OPEN by BBMP.",
+      "read": false,
+      "createdAt": "2026-06-29T07:24:03.614Z"
+    },
+    {
+      "id": "notif_1782717878615",
+      "userId": "user_rahul",
+      "type": "status_update",
+      "reportId": "report_emergency_flooding",
+      "title": "⚠️ Status Update: Severe Highway Flooding & Road Blockage at Underpass",
+      "body": "Your flagged flooding on Residency Road Flyover Underpass has been updated to RESOLVED by BBMP.",
+      "read": false,
+      "createdAt": "2026-06-29T07:24:38.615Z"
+    },
+    {
+      "id": "notif_1782717913616",
+      "userId": "user_rahul",
+      "type": "status_update",
+      "reportId": "report_1",
+      "title": "⚠️ Status Update: Massive crater-like pothole on Residency Road",
+      "body": "Your flagged pothole on Residency Road has been updated to OPEN by BBMP.",
+      "read": false,
+      "createdAt": "2026-06-29T07:25:13.616Z"
+    },
+    {
+      "id": "notif_1782717948617",
+      "userId": "user_rahul",
+      "type": "status_update",
+      "reportId": "report_1",
+      "title": "⚠️ Status Update: Massive crater-like pothole on Residency Road",
+      "body": "Your flagged pothole on Residency Road has been updated to OPEN by BBMP.",
+      "read": false,
+      "createdAt": "2026-06-29T07:25:48.617Z"
+    },
+    {
+      "id": "notif_1782717983618",
+      "userId": "user_rahul",
+      "type": "status_update",
+      "reportId": "report_1",
+      "title": "⚠️ Status Update: Massive crater-like pothole on Residency Road",
+      "body": "Your flagged pothole on Residency Road has been updated to OPEN by BBMP.",
+      "read": false,
+      "createdAt": "2026-06-29T07:26:23.618Z"
+    },
+    {
+      "id": "notif_1782718018619",
+      "userId": "user_rahul",
+      "type": "status_update",
+      "reportId": "report_1",
+      "title": "⚠️ Status Update: Massive crater-like pothole on Residency Road",
+      "body": "Your flagged pothole on Residency Road has been updated to OPEN by BBMP.",
+      "read": false,
+      "createdAt": "2026-06-29T07:26:58.619Z"
+    },
+    {
+      "id": "notif_1782718084341",
+      "userId": "user_rahul",
+      "type": "status_update",
+      "reportId": "report_1",
+      "title": "⚠️ Status Update: Massive crater-like pothole on Residency Road",
+      "body": "Your flagged pothole on Residency Road has been updated to OPEN by BBMP.",
+      "read": false,
+      "createdAt": "2026-06-29T07:28:04.341Z"
+    },
+    {
+      "id": "notif_1782718119342",
+      "userId": "user_rahul",
+      "type": "status_update",
+      "reportId": "report_1",
+      "title": "⚠️ Status Update: Massive crater-like pothole on Residency Road",
+      "body": "Your flagged pothole on Residency Road has been updated to OPEN by BBMP.",
+      "read": false,
+      "createdAt": "2026-06-29T07:28:39.342Z"
+    },
+    {
+      "id": "notif_1782718154342",
+      "userId": "user_rahul",
+      "type": "status_update",
+      "reportId": "report_1",
+      "title": "⚠️ Status Update: Massive crater-like pothole on Residency Road",
+      "body": "Your flagged pothole on Residency Road has been updated to OPEN by BBMP.",
+      "read": false,
+      "createdAt": "2026-06-29T07:29:14.343Z"
+    },
+    {
+      "id": "notif_1782718189343",
+      "userId": "user_rahul",
+      "type": "status_update",
+      "reportId": "report_1",
+      "title": "⚠️ Status Update: Massive crater-like pothole on Residency Road",
+      "body": "Your flagged pothole on Residency Road has been updated to OPEN by BBMP.",
+      "read": false,
+      "createdAt": "2026-06-29T07:29:49.343Z"
+    },
+    {
+      "id": "notif_1782718224343",
+      "userId": "user_rahul",
+      "type": "status_update",
+      "reportId": "report_1",
+      "title": "⚠️ Status Update: Massive crater-like pothole on Residency Road",
+      "body": "Your flagged pothole on Residency Road has been updated to OPEN by BBMP.",
+      "read": false,
+      "createdAt": "2026-06-29T07:30:24.343Z"
+    },
+    {
+      "id": "notif_1782718259344",
+      "userId": "user_rahul",
+      "type": "status_update",
+      "reportId": "report_1",
+      "title": "⚠️ Status Update: Massive crater-like pothole on Residency Road",
+      "body": "Your flagged pothole on Residency Road has been updated to OPEN by BBMP.",
+      "read": false,
+      "createdAt": "2026-06-29T07:30:59.344Z"
+    },
+    {
+      "id": "notif_1782718294344",
+      "userId": "user_rahul",
+      "type": "status_update",
+      "reportId": "report_1",
+      "title": "⚠️ Status Update: Massive crater-like pothole on Residency Road",
+      "body": "Your flagged pothole on Residency Road has been updated to OPEN by BBMP.",
+      "read": false,
+      "createdAt": "2026-06-29T07:31:34.344Z"
+    },
+    {
+      "id": "notif_1782718329345",
+      "userId": "user_rahul",
+      "type": "status_update",
+      "reportId": "report_1",
+      "title": "⚠️ Status Update: Massive crater-like pothole on Residency Road",
+      "body": "Your flagged pothole on Residency Road has been updated to OPEN by BBMP.",
+      "read": false,
+      "createdAt": "2026-06-29T07:32:09.345Z"
+    },
+    {
+      "id": "notif_1782718364345",
+      "userId": "user_rahul",
+      "type": "status_update",
+      "reportId": "report_1",
+      "title": "⚠️ Status Update: Massive crater-like pothole on Residency Road",
+      "body": "Your flagged pothole on Residency Road has been updated to OPEN by BBMP.",
+      "read": false,
+      "createdAt": "2026-06-29T07:32:44.345Z"
+    },
+    {
+      "id": "notif_1782718399347",
+      "userId": "user_rahul",
+      "type": "status_update",
+      "reportId": "report_1",
+      "title": "⚠️ Status Update: Massive crater-like pothole on Residency Road",
+      "body": "Your flagged pothole on Residency Road has been updated to OPEN by BBMP.",
+      "read": false,
+      "createdAt": "2026-06-29T07:33:19.347Z"
+    },
+    {
+      "id": "notif_1782718434349",
+      "userId": "user_rahul",
+      "type": "status_update",
+      "reportId": "report_1",
+      "title": "⚠️ Status Update: Massive crater-like pothole on Residency Road",
+      "body": "Your flagged pothole on Residency Road has been updated to OPEN by BBMP.",
+      "read": false,
+      "createdAt": "2026-06-29T07:33:54.349Z"
+    }
+  ],
+  "currentUserSessionId": "user_rahul"
+}
